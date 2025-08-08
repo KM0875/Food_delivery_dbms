@@ -3,7 +3,7 @@
 A database management system for a food delivery service with SQL scripts and ER model created using PostgreSQL
 
 ## 📂 Contents
-- **schema
+- **schema**
 - **DDL scripts**
 - **queries** 
 - **er_diagram**
